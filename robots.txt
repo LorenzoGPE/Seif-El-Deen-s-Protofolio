@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lorenzogpe.github.io/Seif-El-Deen-s-Protofolio/sitemap.xml

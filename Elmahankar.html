@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seif El-Deen's Portfolio — El Mahankar</title>
+    <meta name="description" content="El Mahankar — an advertising and publicity website built by Seif El-Deen, currently in development.">
+    <meta name="theme-color" content="#f3eee3">
+    <link rel="canonical" href="https://lorenzogpe.github.io/Seif-El-Deen-s-Protofolio/Elmahankar.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <script>
+        (function () {
+            var stored = null;
+            try {
+                stored = localStorage.getItem('sed-theme');
+                var legacy = localStorage.getItem('gpe-theme');
+                if (legacy !== null) {
+                    if (stored !== 'dark' && stored !== 'light' && (legacy === 'dark' || legacy === 'light')) {
+                        stored = legacy;
+                        localStorage.setItem('sed-theme', legacy);
+                    }
+                    localStorage.removeItem('gpe-theme');
+                }
+            } catch (error) {}
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var theme = (stored === 'dark' || stored === 'light')
+                ? stored
+                : (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+            document.documentElement.classList.add('js');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', theme === 'dark' ? '#14120e' : '#f3eee3');
+            window.setTimeout(function () {
+                if (!window.__motionReady) document.documentElement.classList.remove('js');
+            }, 2500);
+        })();
+    </script>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Seif El-Deen Portfolio">
+    <meta property="og:url" content="https://lorenzogpe.github.io/Seif-El-Deen-s-Protofolio/Elmahankar.html">
+    <meta property="og:title" content="Seif El-Deen's Portfolio — El Mahankar">
+    <meta property="og:description" content="El Mahankar — an advertising and publicity website built by Seif El-Deen, currently in development.">
+    <meta property="og:image" content="https://lorenzogpe.github.io/Seif-El-Deen-s-Protofolio/Project_logos/El_Mahankar/logo.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Seif El-Deen's Portfolio — El Mahankar">
+    <meta name="twitter:description" content="El Mahankar — an advertising and publicity website built by Seif El-Deen, currently in development.">
+    <meta name="twitter:image" content="https://lorenzogpe.github.io/Seif-El-Deen-s-Protofolio/Project_logos/El_Mahankar/logo.jpg">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+    <a class="SkipLink" href="#main">Skip to content</a>
+    <header class="SiteHeader">
+        <div class="Header">
+            <a class="Brand" href="index.html" aria-label="Seif El-Deen — Home">
+                <span class="BrandMark">SED</span>
+                <span class="BrandName">Seif El-Deen<small>Game / Web / Software / Mechatronics</small></span>
+            </a>
+            <nav class="HeaderNav" aria-label="Main">
+                <a class="HeaderText" href="Projects.html">Projects</a>
+                <a class="HeaderText" href="index.html#about">About</a>
+                <a class="HeaderText" href="contact.html">Contact</a>
+                <button class="ThemeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+                    <svg class="ThemeIcon ThemeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path>
+                    </svg>
+                    <svg class="ThemeIcon ThemeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <h1 class="hi">El Mahankar — Advertising &amp; Publicity</h1>
+        <p>
+            This site is currently in development — the screenshots below are
+            from the current build.
+        </p>
+        <p>
+            A website built for El Mahankar, an advertising agency, to showcase its services and portfolio.
+        </p>
+        <hr>
+        <h3>Basic Information</h3>
+        <ul class="meta">
+            <li>Type: Website</li>
+            <li>Role: Front-End</li>
+            <li>Feature: Online store</li>
+        </ul>
+        <hr>
+        <h3>Screenshots</h3>
+        <div class="masonry">
+            <!-- TODO: run cwebp to generate responsive variants -->
+            <img src="Project_logos/El_Mahankar/Screenshot_20261029_130237.png"
+                 srcset="Project_logos/El_Mahankar/Screenshot_20261029_130237-800.png 800w,
+                         Project_logos/El_Mahankar/Screenshot_20261029_130237-1200.png 1200w,
+                         Project_logos/El_Mahankar/Screenshot_20261029_130237.png 1680w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 480px"
+                 class="like_card" alt="El Mahankar website screenshot 1"
+                 width="1680" height="1050" loading="lazy">
+            <!-- TODO: run cwebp to generate responsive variants -->
+            <img src="Project_logos/El_Mahankar/Screenshot_20261029_130315.png"
+                 srcset="Project_logos/El_Mahankar/Screenshot_20261029_130315-800.png 800w,
+                         Project_logos/El_Mahankar/Screenshot_20261029_130315-1200.png 1200w,
+                         Project_logos/El_Mahankar/Screenshot_20261029_130315.png 1680w"
+                 sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 480px"
+                 class="like_card" alt="El Mahankar website screenshot 2"
+                 width="1680" height="1050" loading="lazy">
+            <img src="Project_logos/El_Mahankar/Screenshot_20261029_130433.png"
+                 class="like_card" alt="El Mahankar website screenshot 3"
+                 width="981" height="540" loading="lazy">
+        </div>
+        <hr>
+        <h3>More Projects</h3>
+        <a class="ContactUs_D" href="Projects.html">Back to Projects</a>
+    </main>
+    <footer>
+        <div class="Footer">
+            <p class="FooterText">&copy; 2026 Seif El-Deen</p>
+            <nav class="FooterLinks" aria-label="More pages">
+                <a href="Projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
